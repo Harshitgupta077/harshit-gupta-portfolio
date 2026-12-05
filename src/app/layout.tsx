@@ -59,6 +59,7 @@ export const metadata: Metadata = {
       "Portfolio of Harshit Gupta — machine learning, SQL, Python, and Power BI projects that turn raw data into decisions.",
   },
   robots: { index: true, follow: true },
+  verification: { google: "X3xthBEmEv3B690sTJpWWtxQ_B7s0_EZEsb5eEXmaIk" },
 };
 
 export default function RootLayout({
