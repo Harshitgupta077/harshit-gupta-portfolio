@@ -3,7 +3,7 @@ import { getToken } from "next-auth/jwt";
 import type { NextRequest } from "next/server";
 
 const projectsPath = "src/lib/projects.json";
-const resumePath = "public/resume/Harshit_Gupta_Resume.pdf";
+const resumePath = "public/resume/Harshit_Gupta_Portfolio.pdf";
 
 export class GitHubApiError extends Error {
   constructor(

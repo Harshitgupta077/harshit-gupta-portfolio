@@ -14,7 +14,7 @@ export const profile = {
   linkedin: "https://linkedin.com/in/harshit-guptaaaa",
   github: "https://github.com/Harshitgupta077",
   githubUsername: "Harshitgupta077",
-  resumeFile: "/resume/Harshit_Gupta_Resume.pdf",
+  resumeFile: "/resume/Harshit_Gupta_Portfolio.pdf",
   summary:
     "Bachelor of Computer Applications (BCA) graduate (2026, GPA 8.04/10) with hands-on experience in machine learning, predictive modeling, NLP, and exploratory data analysis using Python, SQL, Pandas, NumPy, and scikit-learn. Built end-to-end ML pipelines for customer churn prediction, fraud detection, and email spam classification, covering data preprocessing, feature engineering, hyperparameter tuning, and model evaluation. Skilled in data visualization and business intelligence (Power BI, Excel, Matplotlib, Seaborn) and completed a 3-month data analysis internship. Also built websites for two businesses (a retail clothing shop and a finance/CPA firm) and delivered technical writing for a client on statistics, Python, and SQL in document format.",
   goals:

@@ -27,7 +27,7 @@ const siteUrl = "https://harshitgupta.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Harshit Gupta — Data Scientist & Data Analyst",
+  title: "Harshit Gupta Portfolio",
   description:
     "Portfolio of Harshit Gupta, a data scientist specializing in machine learning, Python, SQL, and Power BI — building models, dashboards, and analysis that turn raw data into decisions.",
   keywords: [
@@ -44,16 +44,16 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Harshit Gupta" }],
   openGraph: {
-    title: "Harshit Gupta — Data Scientist & Data Analyst",
+    title: "Harshit Gupta Portfolio",
     description:
       "Portfolio of Harshit Gupta — machine learning, SQL, Python, and Power BI projects that turn raw data into decisions.",
     url: siteUrl,
-    siteName: "Harshit Gupta",
+    siteName: "Harshit Gupta Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Harshit Gupta — Data Scientist & Data Analyst",
+    title: "Harshit Gupta Portfolio",
     description:
       "Portfolio of Harshit Gupta — machine learning, SQL, Python, and Power BI projects that turn raw data into decisions.",
   },

@@ -1,4 +1,4 @@
-# Harshit Gupta — Portfolio
+# Harshit Gupta Portfolio
 
 A premium, recruiter-focused personal portfolio built with Next.js 16 (App Router), Tailwind CSS, and Framer Motion. All content is sourced from the provided resume and public GitHub repositories (`github.com/Harshitgupta077`) — nothing has been invented.
 
@@ -23,7 +23,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 - **Projects:** `src/lib/projects.json`
 - **Other portfolio content:** `src/lib/data.ts`
-- **Resume PDF:** `public/resume/Harshit_Gupta_Resume.pdf`
+- **Resume PDF:** `public/resume/Harshit_Gupta_Portfolio.pdf`
 
 When the admin panel is configured, open `/admin` on the deployed site to add, edit, or remove projects and upload a replacement resume. Saving creates a commit in the configured GitHub repository; Vercel then rebuilds the public site.
 
@@ -32,7 +32,7 @@ When the admin panel is configured, open `/admin` on the deployed site to add, e
 The admin panel uses GitHub sign-in and only allows the username set in `GITHUB_ADMIN_USER`. GitHub write access is kept on the server in a fine-grained token limited to this repository.
 
 1. Create a GitHub OAuth App. Set its callback URL to `https://YOUR-SITE.vercel.app/api/auth/callback/github`.
-2. Create a fine-grained personal access token limited to the private portfolio repository, with **Contents: Read and write** permission.
+2. Create a fine-grained personal access token limited to the portfolio repository, with **Contents: Read and write** permission.
 3. Add the values from `.env.example` to Vercel's project environment variables. Set `NEXTAUTH_URL` to the deployed site URL, create a unique `NEXTAUTH_SECRET`, and add the OAuth app ID/secret and fine-grained token. Never commit secrets or put them in browser code.
 4. Redeploy after setting environment variables. Sign in at `/admin` with the authorized GitHub account.
 
