@@ -62,13 +62,13 @@
   {
     "slug": "fraud-detection-using-machine-learning",
     "title": "Fraud Detection",
-    "description": "Classification models for detecting fraudulent transactions, from preprocessing through evaluation.",
-    "longDescription": "A machine learning project for detecting fraudulent transactions — covering data preprocessing, feature engineering, classification modeling, and model evaluation.",
+    "description": "Transaction preprocessing and SVC classifier training for fraud detection.",
+    "longDescription": "A notebook-driven fraud detection project that preprocesses transaction fields and fits an SVC classifier. The current notebook does not report held-out evaluation metrics.",
     "tech": ["Python", "scikit-learn", "Pandas"],
     "features": [
-      "Preprocessing of transaction data",
-      "Feature engineering for fraud signals",
-      "Classification model evaluation"
+      "Preprocessing and encoding categorical transaction fields",
+      "SVC classifier training",
+      "Notebook-based experimentation on transaction data"
     ],
     "category": "Machine Learning",
     "github": "https://github.com/Harshitgupta077/fraud-detection-using-machine-learning",
@@ -90,7 +90,7 @@
     "stars": 1
   },
   {
-    "slug": "harshit-gupta7-portfolio",
+    "slug": "harshit-gupta-portfolio",
     "title": "Personal Portfolio Website",
     "description": "Responsive portfolio website showcasing projects, skills, experience, and certifications — built with Next.js and deployed on Vercel.",
     "longDescription": "This site: a responsive portfolio built with Next.js 16, TypeScript, Tailwind CSS, and Framer Motion, with dark/light mode and all content managed from editable content files, deployed on Vercel.",
@@ -101,7 +101,7 @@
       "All content driven from a single data file"
     ],
     "category": "Web Development",
-    "github": "https://github.com/Harshitgupta077/harshit-gupta7-portfolio",
+    "github": "https://github.com/Harshitgupta077/harshit-gupta-portfolio",
     "stars": 1
   }
 ]
