@@ -9,6 +9,7 @@ A portfolio of six data projects plus this personal website. The projects cover 
 ## Project previews
 
 These visuals come from the deployed site and saved notebook outputs.
+The Excel and Power BI repositories do not contain screenshot assets, so their dashboards are linked rather than represented with mock screenshots.
 
 | E-commerce sales analysis | Customer churn analysis |
 | --- | --- |
