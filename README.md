@@ -1,6 +1,6 @@
 # Harshit Gupta Portfolio
 
-Live site: https://harshit-gupta7-portfolio-private.vercel.app
+Live site: https://harshit-gupta-portfolio-hg.vercel.app
 
 GitHub source: https://github.com/Harshitgupta077/harshit-gupta-portfolio
 
