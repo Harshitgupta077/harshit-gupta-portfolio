@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink dark:bg-ink dark:text-paper font-body antialiased transition-colors duration-300;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2563eb, #7c3aed);
+  border-radius: 999px;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/60 dark:bg-white/[0.045] backdrop-blur-xl border border-black/5 dark:border-white/10 shadow-glass-sm;
+  }
+  .glass-strong {
+    @apply bg-white/75 dark:bg-white/[0.07] backdrop-blur-2xl border border-black/5 dark:border-white/[0.12] shadow-glass;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent;
+  }
+  .grid-bg {
+    background-size: 44px 44px;
+    @apply bg-grid-light dark:bg-grid-dark;
+  }
+  .section-pad {
+    @apply px-6 sm:px-10 lg:px-20;
+  }
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-paper dark:focus-visible:ring-offset-ink;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

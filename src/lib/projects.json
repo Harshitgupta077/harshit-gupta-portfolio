@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "ecom-sales-analysis",
+    "title": "E-commerce Sales Analysis",
+    "description": "Exploratory data analysis of e-commerce transaction data to uncover customer and product performance patterns.",
+    "longDescription": "Notebook-driven EDA project analyzing e-commerce sales transactions — cleaning raw records, engineering features, and visualizing trends across customers, products, and regions. Mirrors the Superstore EDA work carried out during the Outrix internship.",
+    "tech": ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
+    "features": [
+      "Data cleaning and preprocessing of raw transaction records",
+      "Customer and product performance breakdowns",
+      "Trend visualization across time and region"
+    ],
+    "category": "Analytics",
+    "github": "https://github.com/Harshitgupta077/ecom-sales-analysis",
+    "stars": 1
+  },
+  {
+    "slug": "sales-dashboard-using-excel",
+    "title": "Sales Dashboard (Excel)",
+    "description": "Interactive Excel sales dashboard tracking revenue, profit, and region-wise performance for stakeholder KPI monitoring.",
+    "longDescription": "An interactive Excel dashboard built to give business stakeholders a single view of sales performance — revenue, profit, and region-level breakdowns — for ongoing KPI monitoring. Built during the Outrix data analytics internship.",
+    "tech": ["Excel", "PivotTables", "DAX-style formulas"],
+    "features": [
+      "Revenue and profit KPI tracking",
+      "Region-wise performance breakdown",
+      "Stakeholder-ready, no-code interactivity"
+    ],
+    "category": "BI Dashboard",
+    "github": "https://github.com/Harshitgupta077/sales-dashboard-using-excel",
+    "stars": 1
+  },
+  {
+    "slug": "interactive-business-dashboard-powerbi",
+    "title": "Business Performance Dashboard (Power BI)",
+    "description": "Interactive Power BI dashboard for business performance analysis — sales KPIs, customer insights, and profitability.",
+    "longDescription": "An executive-level Power BI report covering sales KPIs, customer insights, and profitability analysis, designed for at-a-glance business reporting.",
+    "tech": ["Power BI", "DAX", "Data Modeling"],
+    "features": [
+      "Sales KPI tracking",
+      "Customer insight breakdowns",
+      "Profitability and executive-level reporting views"
+    ],
+    "category": "BI Dashboard",
+    "github": "https://github.com/Harshitgupta077/interactive-business-dashboard-powerbi",
+    "stars": 1
+  },
+  {
+    "slug": "customer-churn-prediction",
+    "title": "Customer Churn Prediction",
+    "description": "End-to-end churn prediction using Logistic Regression with feature engineering and hyperparameter tuning.",
+    "longDescription": "An end-to-end classification pipeline that predicts customer churn using Logistic Regression — covering feature engineering, preprocessing pipelines, hyperparameter tuning, and model evaluation.",
+    "tech": ["Python", "scikit-learn", "Pandas", "Logistic Regression"],
+    "features": [
+      "Feature engineering and preprocessing pipeline",
+      "Hyperparameter tuning",
+      "Model evaluation on held-out data"
+    ],
+    "category": "Machine Learning",
+    "github": "https://github.com/Harshitgupta077/customer-churn-prediction",
+    "stars": 1
+  },
+  {
+    "slug": "fraud-detection-using-machine-learning",
+    "title": "Fraud Detection",
+    "description": "Classification models for detecting fraudulent transactions, from preprocessing through evaluation.",
+    "longDescription": "A machine learning project for detecting fraudulent transactions — covering data preprocessing, feature engineering, classification modeling, and model evaluation.",
+    "tech": ["Python", "scikit-learn", "Pandas"],
+    "features": [
+      "Preprocessing of transaction data",
+      "Feature engineering for fraud signals",
+      "Classification model evaluation"
+    ],
+    "category": "Machine Learning",
+    "github": "https://github.com/Harshitgupta077/fraud-detection-using-machine-learning",
+    "stars": 1
+  },
+  {
+    "slug": "email-spam-detection",
+    "title": "Email Spam Detection",
+    "description": "NLP-based spam classifier using TF-IDF feature extraction and machine learning.",
+    "longDescription": "A complete NLP pipeline for email spam detection — text preprocessing, TF-IDF feature extraction, and machine learning classification to flag spam messages.",
+    "tech": ["Python", "scikit-learn", "NLP", "TF-IDF"],
+    "features": [
+      "Text preprocessing pipeline",
+      "TF-IDF feature extraction",
+      "Spam / not-spam classification"
+    ],
+    "category": "Machine Learning",
+    "github": "https://github.com/Harshitgupta077/Email-Spam-Detection-Using-ML",
+    "stars": 1
+  },
+  {
+    "slug": "harshit-gupta7-portfolio",
+    "title": "Personal Portfolio Website",
+    "description": "Responsive portfolio website showcasing projects, skills, experience, and certifications — built with Next.js and deployed on Vercel.",
+    "longDescription": "This site: a responsive portfolio built with Next.js 16, TypeScript, Tailwind CSS, and Framer Motion, with dark/light mode and all content managed from editable content files, deployed on Vercel.",
+    "tech": ["Next.js 16", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "features": [
+      "Responsive layout with dark/light mode",
+      "Scroll animations and project detail modals",
+      "All content driven from a single data file"
+    ],
+    "category": "Web Development",
+    "github": "https://github.com/Harshitgupta077/harshit-gupta7-portfolio",
+    "stars": 1
+  }
+]
