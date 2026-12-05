@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, Download, Mail, FolderGit2 } from "lucide-react";
+import { ArrowDown, Download, Mail, FolderGit2, Linkedin } from "lucide-react";
 import TypingRoles from "./TypingRoles";
 import QuerySignature from "./QuerySignature";
 import { profile } from "@/lib/data";
@@ -62,6 +62,14 @@ export default function Hero() {
                 className="inline-flex items-center gap-2 font-semibold px-2 py-3.5 opacity-75 hover:opacity-100 transition-opacity focus-ring rounded"
               >
                 <Mail size={16} /> Contact Me
+              </a>
+              <a
+                href={profile.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-semibold px-2 py-3.5 opacity-75 hover:opacity-100 transition-opacity focus-ring rounded"
+              >
+                <Linkedin size={16} /> LinkedIn
               </a>
             </div>
           </motion.div>

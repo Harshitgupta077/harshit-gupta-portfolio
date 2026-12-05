@@ -23,7 +23,7 @@ const mono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://harshitgupta.dev";
+const siteUrl = "https://harshit-gupta-portfolio-hg.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -43,6 +43,7 @@ export const metadata: Metadata = {
     "scikit-learn",
   ],
   authors: [{ name: "Harshit Gupta" }],
+  alternates: { canonical: siteUrl },
   openGraph: {
     title: "Harshit Gupta Portfolio",
     description:
