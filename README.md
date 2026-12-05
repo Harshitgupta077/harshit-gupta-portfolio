@@ -1,5 +1,8 @@
 # Harshit Gupta Portfolio
 
+Live site: https://harshit-gupta7-portfolio-private.vercel.app  
+GitHub source: https://github.com/Harshitgupta077/harshit-gupta-portfolio
+
 A premium, recruiter-focused personal portfolio built with Next.js 16 (App Router), Tailwind CSS, and Framer Motion. All content is sourced from the provided resume and public GitHub repositories (`github.com/Harshitgupta077`) — nothing has been invented.
 
 ## Stack
